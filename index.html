@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <label>
+        Load session
+        <input type="file" id="load-session" accept=".json,.sqlite,.txt" />
+      </label>
+    </div>
+
+    <div>
+      <button id="create-downloadable-session">
+        Create downloadable session
+      </button>
+      <span id="file-container"></span>
+    </div>
+
+    <div id="data-settings"></div>
+    <div id="data-users"></div>
+
+    <div
+      class="edit-modal"
+      style="
+        margin-top: 32px;
+        border: 2px solid #007bff;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        background: #f8f9fa;
+      "
+    >
+      <h3 style="margin-top: 0">Edit Record</h3>
+      <form id="dynamic-edit-form">
+        <div id="form-inputs"></div>
+        <button
+          type="submit"
+          style="
+            margin-top: 10px;
+            background: #28a745;
+            color: white;
+            padding: 5px 10px;
+            border: none;
+            cursor: pointer;
+          "
+        >
+          Save Changes
+        </button>
+        <button
+          type="button"
+          id="cancel-edit"
+          style="margin-top: 10px; margin-left: 10px; cursor: pointer"
+        >
+          Cancel
+        </button>
+      </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/alasql@4.17.0/dist/alasql.min.js"></script>
+    <!-- Must come after library is loaded -->
+    <script src="main.js"></script>
+  </body>
+</html>
